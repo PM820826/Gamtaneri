@@ -1,0 +1,107 @@
+*{
+padding:0px;
+margin:0px;
+}
+
+#saerto {
+width:1700px;
+margin:auto;     /*sazgvrebi avtomaturad anu gaacentra*/
+}
+
+#img {
+float:left; /*uwert zedas rom aitanos magla qvdea divi*/
+}
+
+#img img{
+width:600px; 
+height:80px;
+}
+
+#menu {
+text-align:right;
+overflow:hidden; /*alagebs tavis adgilze*/
+width:900px; 
+height:80px;
+float:right;
+}
+
+#menu li{
+list-style-type:none;   /*gaaqrobs wertilebs*/
+float:left;   /*dasvavs gverdigverd*/
+padding:30px;     /*shida sazgvari*/
+overflow:hidden; /*alagebs tavis adgilze*/
+}
+
+#menu li a {
+text-decoration:none;    /*links moashorebs xazebs*/
+color: #318060;   /*sityvebis feri*/
+background-color: white;   /*sityvebis qvesh feri*/
+padding:5px;
+border-radius: 4em; /*momrgvaleba davamate*/
+overflow:hidden; /*alagebs tavis adgilze*/
+}
+
+#menu li a:hover{    /*mausis mitanis efeqti*/
+background-color:white;
+color:#38B000;
+overflow:hidden; /*alagebs tavis adgilze*/
+}
+
+#content {
+width:1700px;
+display:flex; /*moargebs parametrebs*/
+}
+
+#left {
+width:300px;
+float:left; /*gverdigverd*/
+}
+
+#left p {
+text-indent:20px;
+}
+
+#center {
+width:1000px;
+float:left;  /*gverdigverd*/
+}
+
+#center img {
+width:600px;
+padding:40px; /*acentrebs fotos*/
+float:left;  /*gverdigverd*/
+}
+
+#center p {
+width:200px;
+padding:40px;  /*acentrebs teqsts*/
+float:left;  /*gverdigverd*/
+text-indent:20px;
+}
+
+#right {
+width:400px;
+float:left;   /*gverdigverd*/
+}
+
+#right p {
+text-indent:20px;
+}
+
+#footer {
+width:1700px;
+overflow:hidden;
+}
+
+#ufleba {
+width:850px;
+overflow:hidden;
+float:left;
+}
+
+#kontaqti {
+width:850px;
+text-align:right;
+float:right;
+overflow:hidden;
+}
